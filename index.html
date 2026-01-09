@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Enhanced Meta Tags with Keywords -->
+    <title>Friendly Mugs | Premium Sustainable Coffee Mugs & Eco Friendly Cups</title>
+    <meta name="description" content="Discover premium sustainable coffee mugs, eco friendly cups, and reusable coffee cups. Shop biodegradable cups, bamboo coffee cups, and custom keep cups. Compare with Starbucks reusable cups and Huskee cups. Free shipping in India.">
+    
+    <meta name="keywords" content="sustainable coffee mug, eco friendly cup, reusable coffee cup, biodegradable cups, starbucks reusable cups, huskee cups, reusable cup, bamboo coffee cup, reusable cups with lids, custom keep cups">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Friendly Mugs | Premium Sustainable Coffee Mugs & Eco Friendly Cups">
+    <meta property="og:description" content="Shop the best sustainable coffee mugs, eco friendly reusable cups, and biodegradable bamboo coffee cups. Perfect alternative to Starbucks reusable cups.">
+    <meta property="og:type" content="website">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        earth: {
+                            50: '#fbfbf9',
+                            100: '#f2f0e9',
+                            200: '#e3e0d3',
+                            400: '#a8b38a',
+                            600: '#8A9A5B',
+                            700: '#6d7a4a',
+                            800: '#3e4a36',
+                            900: '#2c3326',
+                        },
+                        accent: {
+                            blue: '#3a86ff',
+                            teal: '#2ec4b6',
+                            coral: '#ff6b6b',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-in-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #f2f0e9 0%, #e3e0d3 100%);
+        }
+        .feature-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .comparison-table tr {
+            transition: background-color 0.2s ease;
+        }
+        .comparison-table tr:hover {
+            background-color: rgba(138, 154, 91, 0.1);
+        }
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(138, 154, 91, 0.3), transparent);
+        }
+        .eco-badge {
+            position: relative;
+            overflow: hidden;
+        }
+        .eco-badge::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 1%, transparent 1%);
+            background-size: 10px 10px;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="bg-earth-50 text-earth-900 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md border-b border-earth-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-earth-800 tracking-tight flex items-center">
+                <i class="fas fa-leaf text-earth-600 mr-2"></i>
+                Friendly<span class="text-earth-600">Mugs.</span>
+                <span class="ml-2 text-xs bg-earth-100 text-earth-700 px-2 py-1 rounded-full font-medium">Eco Friendly</span>
+            </div>
+            
+            <div class="hidden lg:flex space-x-10 text-sm font-semibold text-earth-800">
+                <a href="#benefits" class="hover:text-earth-600 transition-colors duration-200 flex items-center">
+                    <i class="fas fa-seedling mr-2 text-earth-400"></i> Why Sustainable?
+                </a>
+                <a href="#shop" class="hover:text-earth-600 transition-colors duration-200 flex items-center">
+                    <i class="fas fa-mug-hot mr-2 text-earth-400"></i> Shop Reusable Cups
+                </a>
+                <a href="#compare" class="hover:text-earth-600 transition-colors duration-200 flex items-center">
+                    <i class="fas fa-balance-scale mr-2 text-earth-400"></i> Compare Cups
+                </a>
+                <a href="#custom" class="hover:text-earth-600 transition-colors duration-200 flex items-center">
+                    <i class="fas fa-palette mr-2 text-earth-400"></i> Custom Keep Cups
+                </a>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <button class="hidden md:flex items-center text-earth-700 hover:text-earth-600 transition">
+                    <i class="fas fa-search mr-1"></i>
+                    <span class="text-sm font-medium">Search</span>
+                </button>
+                <button class="bg-earth-800 text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-earth-700 transition-all duration-200 flex items-center shadow-md hover:shadow-lg">
+                    <i class="fas fa-shopping-cart mr-2"></i>
+                    Cart <span class="ml-1 bg-earth-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                </button>
+                <button class="lg:hidden text-earth-800">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-24 px-6 hero-gradient relative overflow-hidden">
+        <div class="absolute top-10 right-10 w-64 h-64 bg-earth-600/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-10 left-10 w-80 h-80 bg-earth-400/5 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center relative z-10">
+            <div class="animate-fade-in">
+                <div class="inline-flex items-center px-4 py-2 rounded-full bg-earth-600/10 text-earth-700 text-xs font-bold uppercase tracking-widest mb-6">
+                    <i class="fas fa-recycle mr-2"></i> Zero Waste. 100% Sustainable.
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight text-earth-900 mb-6 animate-slide-up">
+                    The Ultimate <span class="text-earth-600">Reusable Coffee Cup</span> Experience
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed font-poppins">
+                    Discover our collection of premium <strong>sustainable coffee mugs</strong> and <strong>eco friendly cups</strong>. From <strong>bamboo coffee cups</strong> to <strong>reusable cups with lids</strong>, we offer the perfect alternative to disposable cups. Better than <strong>Starbucks reusable cups</strong> and compatible with <strong>Huskee cups</strong> standards.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#shop" class="bg-earth-800 text-white px-8 py-4 rounded-xl font-semibold shadow-lg hover:bg-earth-700 transition-all duration-300 transform hover:-translate-y-1 flex items-center">
+                        <i class="fas fa-shopping-bag mr-3"></i> Shop Eco Friendly Cups
+                    </a>
+                    <a href="#custom" class="px-8 py-4 rounded-xl font-semibold border-2 border-earth-800 text-earth-800 hover:bg-earth-50 transition-all duration-300 flex items-center">
+                        <i class="fas fa-paint-brush mr-3"></i> Design Custom Keep Cups
+                    </a>
+                </div>
+                
+                <div class="mt-12 flex flex-wrap gap-6">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-earth-100 flex items-center justify-center mr-3">
+                            <i class="fas fa-leaf text-earth-600"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">100% Biodegradable</p>
+                            <p class="text-xs text-gray-500">Eco-friendly materials</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-earth-100 flex items-center justify-center mr-3">
+                            <i class="fas fa-truck text-earth-600"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Free Shipping</p>
+                            <p class="text-xs text-gray-500">Across India</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-earth-100 flex items-center justify-center mr-3">
+                            <i class="fas fa-award text-earth-600"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Premium Quality</p>
+                            <p class="text-xs text-gray-500">Lifetime warranty</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative animate-float">
+                <div class="aspect-square bg-gradient-to-br from-earth-100 to-earth-200 rounded-3xl overflow-hidden shadow-2xl relative">
+                    <img src="https://images.unsplash.com/photo-1577937927133-66ef06acdf18?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Sustainable coffee mug on table" class="object-cover w-full h-full">
+                    <div class="absolute top-6 left-6 bg-white/90 backdrop-blur px-4 py-3 rounded-xl text-sm font-bold shadow-lg flex items-center">
+                        <i class="fas fa-star text-yellow-500 mr-2"></i> Top Rated Eco Product 2025
+                    </div>
+                    <div class="absolute bottom-6 right-6 bg-earth-600 text-white px-4 py-3 rounded-xl text-sm font-bold shadow-lg">
+                        <div class="text-xs opacity-90">Best Seller</div>
+                        <div>Bamboo Coffee Cup</div>
+                    </div>
+                </div>
+                
+                <!-- Floating elements -->
+                <div class="absolute -top-6 -left-6 w-32 h-32 bg-accent-teal/10 rounded-full blur-xl"></div>
+                <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-accent-coral/10 rounded-full blur-xl"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose Our <span class="text-earth-600">Reusable Coffee Cups</span>?</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto font-poppins">
+                    Our <strong>biodegradable cups</strong> and <strong>reusable coffee cups</strong> are designed for the eco-conscious coffee lover. Perfect for home, office, or on-the-go use.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="feature-card p-8 bg-earth-50 rounded-2xl border border-earth-100 hover:border-earth-300">
+                    <div class="w-14 h-14 bg-earth-600 text-white rounded-xl flex items-center justify-center mb-6 text-2xl eco-badge">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">100% Sustainable</h3>
+                    <p class="text-sm text-gray-500 mb-4">Our <strong>sustainable coffee mugs</strong> are made from organic bamboo and biodegradable materials.</p>
+                    <a href="#" class="text-earth-600 font-semibold text-sm flex items-center">Learn more <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="feature-card p-8 bg-earth-50 rounded-2xl border border-earth-100 hover:border-earth-300">
+                    <div class="w-14 h-14 bg-earth-600 text-white rounded-xl flex items-center justify-center mb-6 text-2xl">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Perfect Fit Lids</h3>
+                    <p class="text-sm text-gray-500 mb-4">All our <strong>reusable cups with lids</strong> are leak-proof and compatible with most cup holders.</p>
+                    <a href="#" class="text-earth-600 font-semibold text-sm flex items-center">Explore lids <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="feature-card p-8 bg-earth-50 rounded-2xl border border-earth-100 hover:border-earth-300">
+                    <div class="w-14 h-14 bg-earth-600 text-white rounded-xl flex items-center justify-center mb-6 text-2xl">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Temperature Control</h3>
+                    <p class="text-sm text-gray-500 mb-4">Keeps drinks hot for 4+ hours or cold for 8+ hours. Better than <strong>Starbucks reusable cups</strong>.</p>
+                    <a href="#" class="text-earth-600 font-semibold text-sm flex items-center">See comparison <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <div class="feature-card p-8 bg-earth-50 rounded-2xl border border-earth-100 hover:border-earth-300">
+                    <div class="w-14 h-14 bg-earth-600 text-white rounded-xl flex items-center justify-center mb-6 text-2xl">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Custom Designs</h3>
+                    <p class="text-sm text-gray-500 mb-4">Create your own <strong>custom keep cups</strong> with personal engravings and corporate branding.</p>
+                    <a href="#custom" class="text-earth-600 font-semibold text-sm flex items-center">Design yours <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="section-divider"></div>
+
+    <!-- Products Section -->
+    <section id="shop" class="py-20 px-6 bg-earth-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Shop Our <span class="text-earth-600">Eco Friendly Cups</span></h2>
+                <p class="text-gray-600 max-w-3xl mx-auto font-poppins">
+                    Discover our range of <strong>reusable coffee cups</strong>, from <strong>bamboo coffee cups</strong> to ceramic travel mugs. All designed with sustainability in mind.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-earth-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" alt="Bamboo coffee cup with lid">
+                        <span class="absolute top-4 left-4 bg-earth-600 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center">
+                            <i class="fas fa-leaf mr-1"></i> Bamboo
+                        </span>
+                        <span class="absolute top-4 right-4 bg-accent-teal text-white text-xs font-bold px-3 py-1.5 rounded-full">New</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Organic Bamboo Coffee Cup</h3>
+                            <span class="text-earth-800 font-bold text-lg">₹499</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-4">The ultimate <strong>bamboo coffee cup</strong> with natural fibers and silicone lid.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="fas fa-check-circle text-earth-600 mr-2"></i>
+                            <span>Biodegradable & Compostable</span>
+                        </div>
+                        <button class="w-full bg-earth-800 text-white py-3 rounded-lg font-semibold hover:bg-earth-700 transition flex items-center justify-center">
+                            <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-earth-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1536939459926-301728717817?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" alt="Ceramic travel mug with lid">
+                        <span class="absolute top-4 left-4 bg-earth-800 text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center">
+                            <i class="fas fa-mug-hot mr-1"></i> Ceramic
+                        </span>
+                        <span class="absolute top-4 right-4 bg-black text-white text-xs font-bold px-3 py-1.5 rounded-full">Best Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Ceramic Travel Mug</h3>
+                            <span class="text-earth-800 font-bold text-lg">₹899</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-4">Premium <strong>reusable cup with lid</strong> for daily commutes and office use.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="fas fa-check-circle text-earth-600 mr-2"></i>
+                            <span>Double-Wall Insulation</span>
+                        </div>
+                        <button class="w-full bg-earth-800 text-white py-3 rounded-lg font-semibold hover:bg-earth-700 transition flex items-center justify-center">
+                            <i class="fas fa-cart-plus mr-2"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl border border-earth-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1596053748287-c88210332d73?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" alt="Custom engraved eco mug">
+                        <span class="absolute top-4 left-4 bg-accent-blue text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center">
+                            <i class="fas fa-paint-brush mr-1"></i> Custom
+                        </span>
+                        <span class="absolute top-4 right-4 bg-earth-600 text-white text-xs font-bold px-3 py-1.5 rounded-full">Personalize</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold">Custom Keep Cup</h3>
+                            <span class="text-earth-800 font-bold text-lg">From ₹650</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-4">Design your own <strong>custom keep cups</strong> with engravings and logos.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="fas fa-check-circle text-earth-600 mr-2"></i>
+                            <span>Perfect for Corporate Gifts</span>
+                        </div>
+                        <button class="w-full bg-accent-blue text-white py-3 rounded-lg font-semibold hover:bg-blue-600 transition flex items-center justify-center">
+                            <i class="fas fa-palette mr-2"></i> Customize Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <a href="#" class="inline-flex items-center text-earth-700 font-bold hover:text-earth-600">
+                    View All Sustainable Coffee Mugs
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="compare" class="py-20 px-6 bg-earth-800 text-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">How We Compare</h2>
+                <p class="text-earth-100 max-w-3xl mx-auto font-poppins">
+                    See why our <strong>reusable coffee cups</strong> outperform <strong>Starbucks reusable cups</strong> and standard alternatives.
+                </p>
+            </div>
+            
+            <div class="overflow-hidden rounded-2xl border border-earth-700 shadow-xl">
+                <table class="w-full text-left comparison-table">
+                    <thead class="bg-earth-900">
+                        <tr>
+                            <th class="p-6 font-bold text-lg">Feature</th>
+                            <th class="p-6 font-bold text-lg text-earth-400">Friendly Mugs</th>
+                            <th class="p-6 font-bold text-lg text-gray-400">Starbucks Cups</th>
+                            <th class="p-6 font-bold text-lg text-gray-400">Huskee Cups</th>
+                            <th class="p-6 font-bold text-lg text-gray-400">Disposable Cups</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-earth-700 bg-earth-800">
+                        <tr>
+                            <td class="p-6 font-bold">Material</td>
+                            <td class="p-6 text-earth-300 font-medium">Bamboo & Ceramic</td>
+                            <td class="p-6 text-gray-400">Plastic & Steel</td>
+                            <td class="p-6 text-gray-400">Recycled Coffee</td>
+                            <td class="p-6 text-gray-400">Paper/Plastic</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold">Eco-Friendly</td>
+                            <td class="p-6">
+                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-earth-600/30 text-earth-300 text-sm font-bold">
+                                    <i class="fas fa-check-circle mr-1"></i> 100% Biodegradable
+                                </span>
+                            </td>
+                            <td class="p-6 text-gray-400">Partially Recyclable</td>
+                            <td class="p-6">
+                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-gray-700 text-gray-300 text-sm">
+                                    Recycled Materials
+                                </span>
+                            </td>
+                            <td class="p-6 text-gray-400">Not Eco-Friendly</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold">Heat Retention</td>
+                            <td class="p-6 text-earth-300 font-medium">4+ Hours</td>
+                            <td class="p-6 text-gray-400">3 Hours</td>
+                            <td class="p-6 text-gray-400">2.5 Hours</td>
+                            <td class="p-6 text-gray-400">30 Minutes</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold">Lid Options</td>
+                            <td class="p-6">
+                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-earth-600/30 text-earth-300 text-sm">
+                                    5+ Styles
+                                </span>
+                            </td>
+                            <td class="p-6 text-gray-400">Limited</td>
+                            <td class="p-6 text-gray-400">Standard Only</td>
+                            <td class="p-6 text-gray-400">Single Use</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold">Customization</td>
+                            <td class="p-6">
+                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-earth-600/30 text-earth-300 text-sm font-bold">
+                                    <i class="fas fa-check-circle mr-1"></i> Fully Customizable
+                                </span>
+                            </td>
+                            <td class="p-6 text-gray-400">Limited</td>
+                            <td class="p-6 text-gray-400">No</td>
+                            <td class="p-6 text-gray-400">No</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="mt-16 bg-earth-900/50 rounded-2xl p-8 border border-earth-700">
+                <div class="flex flex-col lg:flex-row items-center justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">Looking for <span class="text-earth-400">Corporate Orders</span>?</h3>
+                        <p class="text-earth-100 max-w-2xl">
+                            Get bulk pricing on <strong>sustainable coffee mugs</strong> and <strong>custom keep cups</strong> for your business, events, or promotional gifts.
+                        </p>
+                    </div>
+                    <button class="mt-6 lg:mt-0 bg-earth-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-earth-500 transition flex items-center">
+                        <i class="fas fa-building mr-3"></i> Request Bulk Quote
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customization Section -->
+    <section id="custom" class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Design Your <span class="text-earth-600">Custom Keep Cups</span></h2>
+                    <p class="text-gray-600 mb-8 font-poppins">
+                        Create personalized <strong>reusable coffee cups</strong> with your logo, text, or artwork. Perfect for corporate gifts, weddings, or personal use.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-earth-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-edit text-earth-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Personalized Engraving</h4>
+                                <p class="text-gray-500">Add names, quotes, or dates to make your mug unique.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-earth-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-briefcase text-earth-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Corporate Branding</h4>
+                                <p class="text-gray-500">Print your company logo for eco-friendly promotional items.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 rounded-full bg-earth-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                <i class="fas fa-palette text-earth-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Color Options</h4>
+                                <p class="text-gray-500">Choose from 15+ colors and finishes for your custom cup.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="mt-10 bg-accent-teal text-white px-8 py-4 rounded-xl font-semibold hover:bg-teal-500 transition flex items-center">
+                        <i class="fas fa-magic mr-3"></i> Start Designing Now
+                    </button>
+                </div>
+                
+                <div class="relative">
+                    <div class="aspect-square bg-gradient-to-tr from-earth-100 to-earth-200 rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1000&q=80" alt="Custom engraved coffee mugs" class="object-cover w-full h-full">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-56 h-56 bg-earth-600/10 rounded-full blur-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 px-6 bg-earth-100">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Join the <span class="text-earth-600">Eco Revolution</span></h2>
+            <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
+                Get updates on new <strong>sustainable coffee mugs</strong>, exclusive discounts, and eco-living tips.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                <input type="email" placeholder="Your email address" class="flex-grow px-6 py-4 rounded-xl border border-earth-300 focus:outline-none focus:ring-2 focus:ring-earth-500 focus:border-transparent">
+                <button class="bg-earth-800 text-white px-8 py-4 rounded-xl font-semibold hover:bg-earth-700 transition whitespace-nowrap">
+                    Subscribe Now
+                </button>
+            </div>
+            
+            <p class="text-xs text-gray-500 mt-4">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-earth-900 text-earth-100 py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <h4 class="text-2xl font-bold text-white mb-4 flex items-center">
+                        <i class="fas fa-leaf text-earth-400 mr-2"></i>
+                        Friendly Mugs.
+                    </h4>
+                    <p class="text-earth-300 mb-6 text-sm">
+                        Leading provider of <strong>eco friendly cups</strong> and <strong>sustainable coffee mugs</strong> in India.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-earth-800 flex items-center justify-center hover:bg-earth-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-earth-800 flex items-center justify-center hover:bg-earth-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-earth-800 flex items-center justify-center hover:bg-earth-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-earth-800 flex items-center justify-center hover:bg-earth-700 transition">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                    </div>
+                </div>
+                
+            </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Shop</h4>
+                    <ul class="space-y-4 text-earth-300 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Bamboo Coffee Cups</a></li>
+                        <li><a href="#" class="hover:text-white transition">Ceramic Travel Mugs</a></li>
+                        <li><a href="#" class="hover:text-white transition">Reusable Cups with Lids</a></li>
+                        <li><a href="#" class="hover:text-white transition">Custom Keep Cups</a></li>
+                        <li><a href="#" class="hover:text-white transition">Gift Sets</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Support</h4>
+                    <ul class="space-y-4 text-earth-300 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Track Order</a></li>
+                        <li><a href="#" class="hover:text-white transition">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover:text-white transition">Care Instructions</a></li>
+                        <li><a href="#" class="hover:text-white transition">Bulk Inquiries</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Contact</h4>
+                    <ul class="space-y-4 text-earth-300 text-sm">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-earth-600"></i>
+                            <span>123 Eco Street, Green Park,<br>New Delhi, India 110016</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-earth-600"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-earth-600"></i>
+                            <span>hello@friendlymugs.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-earth-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-earth-400">
+                <p>&copy; 2026 Friendly Mugs. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+                <div class="flex space-x-3 mt-4 md:mt-0 text-xl">
+                    <i class="fab fa-cc-visa hover:text-white transition"></i>
+                    <i class="fab fa-cc-mastercard hover:text-white transition"></i>
+                    <i class="fab fa-cc-amex hover:text-white transition"></i>
+                    <i class="fas fa-rupee-sign hover:text-white transition"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="mobile-menu" class="fixed inset-0 bg-black/50 z-40 hidden opacity-0 transition-opacity duration-300">
+        <div class="absolute top-0 right-0 w-3/4 h-full bg-earth-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col p-6" id="mobile-menu-panel">
+            <div class="flex justify-between items-center mb-8">
+                <span class="text-xl font-bold text-earth-800">Menu</span>
+                <button id="close-menu" class="text-earth-800 text-2xl">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="flex flex-col space-y-6 text-lg font-semibold text-earth-800">
+                <a href="#benefits" class="mobile-link hover:text-earth-600">Why Sustainable?</a>
+                <a href="#shop" class="mobile-link hover:text-earth-600">Shop Mugs</a>
+                <a href="#compare" class="mobile-link hover:text-earth-600">Compare</a>
+                <a href="#custom" class="mobile-link hover:text-earth-600">Custom Design</a>
+                <hr class="border-earth-200">
+                <a href="#" class="text-earth-600">My Account</a>
+                <a href="#" class="text-earth-600">Track Order</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="fixed bottom-10 right-10 bg-earth-800 text-white px-6 py-4 rounded-xl shadow-2xl transform translate-y-24 transition-transform duration-300 z-50 flex items-center">
+        <div class="bg-green-500 rounded-full p-1 mr-3">
+            <i class="fas fa-check text-xs"></i>
+        </div>
+        <div>
+            <h4 class="font-bold text-sm">Added to Cart</h4>
+            <p class="text-xs text-earth-300">Great sustainable choice!</p>
+        </div>
+    </div>
+
+    <script>
+        // 1. Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 2. Mobile Menu Logic
+        const menuBtn = document.querySelector('.lg\\:hidden'); // Selects the hamburger button
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobilePanel = document.getElementById('mobile-menu-panel');
+        const closeBtn = document.getElementById('close-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function openMenu() {
+            mobileMenu.classList.remove('hidden');
+            // Small delay to allow display:block to apply before transition
+            setTimeout(() => {
+                mobileMenu.classList.remove('opacity-0');
+                mobilePanel.classList.remove('translate-x-full');
+            }, 10);
+        }
+
+        function closeMenuFn() {
+            mobileMenu.classList.add('opacity-0');
+            mobilePanel.classList.add('translate-x-full');
+            setTimeout(() => {
+                mobileMenu.classList.add('hidden');
+            }, 300);
+        }
+
+        if(menuBtn) menuBtn.addEventListener('click', openMenu);
+        if(closeBtn) closeBtn.addEventListener('click', closeMenuFn);
+        
+        // Close menu when clicking outside
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) closeMenuFn();
+        });
+
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => link.addEventListener('click', closeMenuFn));
+
+
+        // 3. Add to Cart Toast Notification
+        const addToCartBtns = document.querySelectorAll('button');
+        const toast = document.getElementById('toast');
+        let toastTimer;
+
+        addToCartBtns.forEach(btn => {
+            // Target buttons that say "Add to Cart" or have cart icon
+            if(btn.innerHTML.includes('Cart') || btn.innerHTML.includes('cart')) {
+                btn.addEventListener('click', () => {
+                    // Update Cart Count Badge (Visual only)
+                    const badge = document.querySelector('.fa-shopping-cart').nextElementSibling;
+                    let count = parseInt(badge.innerText);
+                    badge.innerText = count + 1;
+
+                    // Show Toast
+                    toast.classList.remove('translate-y-24');
+                    
+                    // Hide after 3 seconds
+                    clearTimeout(toastTimer);
+                    toastTimer = setTimeout(() => {
+                        toast.classList.add('translate-y-24');
+                    }, 3000);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
